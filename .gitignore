@@ -1,0 +1,32 @@
+# Binaries
+/amode
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go workspace / tooling
+go.work
+go.work.sum
+/vendor/
+
+# Coverage & profiles
+coverage.*
+*.prof
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Agent tooling (local only)
+.agents/
+.claude/
+skills-lock.json
+AGENTS.md
+
+# 发布产物
+/dist/
